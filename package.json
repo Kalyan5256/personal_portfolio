@@ -1,0 +1,28 @@
+{
+  "name": "personal-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio of Dasari Kalyan, a Full Stack Developer (MERN Stack) specializing in React.js, Node.js, and WordPress. Open for freelance contracts and full-time roles.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kalyan5256/personal_portfolio.git"
+  },
+  "keywords": [
+    "portfolio",
+    "mern-stack",
+    "full-stack-developer",
+    "freelancer"
+  ],
+  "author": "Dasari Kalyan <dasarikalyan40@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Kalyan5256/personal_portfolio/issues"
+  },
+  "homepage": "https://github.com/Kalyan5256/personal_portfolio#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
