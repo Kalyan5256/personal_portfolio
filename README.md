@@ -1,21 +1,33 @@
 # Hi there, I'm Kalyan! 👋 (Kalyan5256)
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=F7DF1E&center=true&vCenter=true&width=500&lines=Full+Stack+MERN+Developer;React.js+%26+Node.js+Enthusiast;WordPress+Customizer;Continuous+Learner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=F7DF1E&center=true&vCenter=true&width=500&lines=Full+Stack+MERN+Developer;Freelance+Web+Architect;React.js+%26+Node.js+Expert;WordPress+Customizer" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Freelance%20%26%20Remote%20Work-emerald?style=for-the-badge&logo=workplace&logoColor=white" alt="Freelance Status" />
 </p>
 
 ---
 
 ### 💫 About Me
 
-I am a passionate **Full Stack Developer** focused on building modern web applications using the **MERN stack**. I enjoy solving real-world problems, creating responsive user interfaces, developing robust REST APIs, and continuously learning new technologies.
+I am a passionate **Full Stack MERN Developer & Freelancer** focused on building high-performance web applications, optimizing databases, and designing customized content management systems. With over 2+ years of hands-on experience, I help clients and teams turn ideas into production-ready software solutions.
 
-* 💻 **Full Stack MERN Developer** specializing in clean, maintainable architecture.
-* 🌐 Experienced in building interactive single page applications (SPAs) with **React.js**.
-* 🎨 Frontend Developer with responsive UI expertise using modern libraries (Tailwind CSS, Bootstrap).
-* ⚡ **WordPress Developer** experienced in building customized business sites with Astra, Spectra, and Gutenberg.
-* 📚 Currently studying advanced backend architectures, DevOps, and cloud environments.
-* 🎯 Goal: Build scalable web applications and contribute to impactful open-source projects.
+* 💼 **Freelancer & Remote Developer** ready to collaborate on custom web builds.
+* 💻 **Full Stack MERN Developer** specializing in clean, maintainable, and scalable codebases.
+* ⚡ **WordPress Specialist** experienced in configuring Astra, Spectra, Gutenberg, and creating custom CSS layouts.
+* 📈 **Performance Booster** with a proven track record of optimizing MySQL/MongoDB queries and improving page speed by up to 20%.
+* 📚 Currently studying advanced backend architectures, cloud platforms (AWS, Docker), and CI/CD pipelines.
+
+---
+
+### 💼 Freelance Services I Offer
+
+* ⚛️ **Custom MERN Applications**: Complete single-page apps (SPAs) with secure authentication (JWT), admin panels, and payment checkouts (Razorpay).
+* ⚙️ **REST APIs & Database Redesigns**: Designing fast backend services with Node.js/Express.js and building/optimizing MySQL and MongoDB database schemas.
+* 🌐 **WordPress Development & Speed Audits**: Creating clean, responsive business sites using Gutenberg, Astra, and Spectra, styled with custom CSS and optimized for SEO.
+* 🎨 **Figma to Code Conversions**: Implementing modular, responsive frontend screens from designs.
 
 ---
 
@@ -69,40 +81,19 @@ I am a passionate **Full Stack Developer** focused on building modern web applic
 
 ---
 
-### 🌱 Currently Learning & Exploring
-
-* **DevOps:** ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) / ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) / **CI/CD Pipelines**
-* **Languages:** ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-* **Architecture:** System Design patterns & Advanced Node.js optimizations
-
----
-
 ### 📂 Featured Projects
 
 #### 🎓 [LMS Portal](https://github.com/Kalyan5256/adhoc_lms) (Learning Management System)
-* **Stack:** MongoDB, Express.js, React.js, Node.js
-* **Description:** A complete Learning Management System built using the MERN Stack.
-* **Key Features:** 
-  * Student Authentication & Admin Dashboard
-  * Interactive Module & Lesson system with Quizzes
-  * **Razorpay Payment Gateway** Integration
-  * Certificate Generation, Wishlist, and Referral System.
+* **Stack:** MongoDB, Express.js, React.js, Node.js, Razorpay, MySQL
+* **Description:** A full-featured student Learning Management System featuring course modules, lesson plans, quiz configurations, dynamic certificate generators, and Razorpay integrations.
 
-#### 🌐 [Chundi Project](https://github.com/Kalyan5256/chundi_project)
-* **Stack:** React, Vite, CSS
-* **Description:** A modern, high-performance web interface designed for business management.
-* **Key Features:**
-  * Clean, interactive component-based UI
-  * Responsive layout with modern styling
-  * Real-time routing and user states
+#### ⚙️ [Chundi Project](https://github.com/Kalyan5256/chundi_project)
+* **Stack:** React, Vite, CSS Variables
+* **Description:** Modern, responsive business layout showing interactive modules and active user states.
 
 #### ✍️ [MERN Blog Website](https://github.com/Kalyan5256/blog_website)
-* **Stack:** MERN Stack, CSS
-* **Description:** Full-stack blogging application with a secure administration system.
-* **Key Features:**
-  * Create, Read, Update, Delete (CRUD) articles
-  * Interactive dashboard with statistics
-  * Secure auth system with JWT tokens
+* **Stack:** MERN Stack, JWT Auth, CSS
+* **Description:** Secure text-publishing dashboard allowing full CRUD operations, secure authorizations, and article uploads.
 
 ---
 
@@ -118,14 +109,14 @@ I am a passionate **Full Stack Developer** focused on building modern web applic
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kalyan5256&theme=radical" alt="GitHub Streak Stats" />
 </p>
 
-
 ---
 
-### 📫 Connect with Me
+### 📫 Connect & Hire Me
+
+Have a freelance project or an open position? Let's discuss details!
 
 * 💼 **LinkedIn:** [https://www.linkedin.com/in/kalyan-dasari-3284971a7/](https://www.linkedin.com/in/kalyan-dasari-3284971a7/)
 * 📧 **Email:** [dasarikalyan40@gmail.com](mailto:dasarikalyan40@gmail.com)
-* 🌐 **Portfolio:** [your-portfolio.com](https://your-portfolio.com)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kalyan-dasari-3284971a7/">
@@ -137,4 +128,4 @@ I am a passionate **Full Stack Developer** focused on building modern web applic
   </a>
 </p>
 
-⭐ *Thank you for visiting my profile! Feel free to explore my repositories or reach out to collaborate on MERN projects.*
+⭐ *Thanks for exploring my profile! Feel free to checkout my repositories or drop me an email to collaborate.*
